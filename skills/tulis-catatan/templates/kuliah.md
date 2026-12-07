@@ -36,8 +36,9 @@ Bagian terpanjang. Satu subbagian per topik, bernomor sesuai bagian 3.
 1. Rekonstruksi alur penalaran dosen sesuai urutan dan logikanya, sebagai langkah bernomor atau paragraf pendek.
 2. Pertahankan setiap detail, syarat, pengecualian, dan peringatan yang disebut dosen.
 3. Masukkan contoh, studi kasus, dan analogi **di dalam langkah yang diilustrasikannya**, lengkap dengan angka dan detailnya.
-4. Isi slide yang relevan diintegrasikan dengan label `[Slide n]`.
-5. Jangan mendefinisikan ulang istilah dari bagian 4. Rujuk rumus dengan "lihat Rumus n".
+4. Bila dosen membandingkan dua atau lebih metode (misalnya Batch GD dibanding SGD, atau Ridge dibanding Lasso), susun tabel pembanding ringkas serta diagram visual konsep (Mermaid atau SVG bersih) di samping penjelasannya agar mekanismenya langsung terbaca.
+5. Isi slide yang relevan diintegrasikan dengan label `[Slide n]`.
+6. Jangan mendefinisikan ulang istilah dari bagian 4. Rujuk rumus dengan "lihat Rumus n".
 
 ## 6. Rumus, Algoritma, dan Kode
 
@@ -56,7 +57,7 @@ Setiap pertanyaan dengan timestamp, siapa yang bertanya (mahasiswa atau dosen), 
 
 Bagian yang menunjukkan tanda kesulitan atau ketidaklengkapan: ditanyakan mahasiswa, disebut sulit oleh dosen, dikoreksi atau diulang dosen, dikebut karena waktu, atau dilewati dan dijadikan bahan belajar mandiri.
 
-Untuk setiap item: satu baris tentang apa yang terjadi dan mengapa ia ditandai, lalu `💬 Extra tip:` berisi penjelasan yang ramah pemula, dengan analogi sederhana bila membantu.
+Untuk setiap item: satu baris tentang apa yang terjadi dan mengapa ia ditandai, lalu `💬 Extra tip:` dibuka dengan definisi konsep paling dasar sebelum rumus, tabel pembanding atau diagram visual (Mermaid/SVG) bila konsepnya abstrak, serta analogi sederhana yang dipetakan balik ke istilah teknisnya.
 
 ## 9. Isi Slide yang Tidak Dibahas
 
